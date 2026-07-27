@@ -1,6 +1,6 @@
 # Hi, I'm Saison 👋
 
-TrentU Computer Science alum, building small fast things that work end-to-end. Currently exploring AI-assisted dev tooling (Cursor) and shipping hackathon projects fast.
+TrentU Computer Science alum, building small fast things that work end-to-end. Currently exploring Cursor, Claude, and OpenAI tools and shipping hackathon and useful day to day life projects fast.
 
 ### 🔨 Featured build
 
@@ -16,5 +16,5 @@ Node.js · Express · JavaScript · Python · Cursor / AI-assisted dev
 
 ### 📫 Reach me
 
-- LinkedIn: <!-- TODO: paste your LinkedIn URL here -->
-- Email: thiruvan.saison@gmail.com
+- LinkedIn: https://www.linkedin.com/in/saison-thiruvananthaselvan-482300172/)
+- Email: sthiruvancodes@gmail.com
